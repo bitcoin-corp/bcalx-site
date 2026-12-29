@@ -157,7 +157,7 @@
     for(var d=1;d<=len;d++)h+='<span data-d="'+d+'" style="--i:'+(k++)+'" class="'+(d===now.getDate()?'today ':'')+(d===pick?'pick ':'')+(has[d]?'has':'')+'">'+d+'</span>';
     box.innerHTML=h;}
     var n=Object.keys(has).length;
-    document.getElementById('m-foot').textContent=n?'Gold outline: a day with a Space.':'Nothing scheduled this month yet.';
+    document.getElementById('m-foot').textContent=n?'Purple outline: a day with a Space.':'Nothing scheduled this month yet.';
   }
 
   function render(items){
