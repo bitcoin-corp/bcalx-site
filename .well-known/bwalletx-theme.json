@@ -2,10 +2,10 @@
   "v": 2,
   "name": "bCalX",
   "mode": "dark",
-  "accent": "#F5B800",
-  "accentHi": "#FFD24D",
+  "accent": "#8B5CF6",
+  "accentHi": "#D5C4FF",
   "bg": "#000000",
-  "surface": "#0D0E11",
-  "text": "#F4F1E8",
+  "surface": "#111214",
+  "text": "#F5F3EE",
   "logo": "/logo.svg"
 }
